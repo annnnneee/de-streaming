@@ -1,0 +1,9 @@
+{
+  "signal": "SIGKILL",
+  "killed_at": "2026-12-14T07:49:47.300779+00:00",
+  "restarted_at": "2026-12-14T07:51:51.899395+00:00",
+  "pause_seconds": 124.59685879107565,
+  "committed_before": 75,
+  "committed_during_pause": 75,
+  "checkpoint": "After committed message 75, before reading next vacancy"
+}

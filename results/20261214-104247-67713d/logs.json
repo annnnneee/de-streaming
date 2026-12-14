@@ -1,0 +1,8 @@
+{
+  "setup": "logs/20261214-104244-setup.txt",
+  "prepare": "logs/20261214-104254-prepare.txt",
+  "benchmark": "logs/20261214-104400-benchmark.txt",
+  "decide": "logs/20261214-104733-decide.txt",
+  "run": "logs/20261214-104750-run.txt",
+  "verify": "logs/20261214-105436-verify.txt"
+}

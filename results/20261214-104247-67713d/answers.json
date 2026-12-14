@@ -1,0 +1,1052 @@
+[
+  {
+    "vacancy_id": 83395419,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:38.376506+00:00"
+  },
+  {
+    "vacancy_id": 86299667,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:36.721352+00:00"
+  },
+  {
+    "vacancy_id": 92202389,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:39.817080+00:00"
+  },
+  {
+    "vacancy_id": 93233715,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:38.848096+00:00"
+  },
+  {
+    "vacancy_id": 93315529,
+    "grade": "lead",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:35.217386+00:00"
+  },
+  {
+    "vacancy_id": 94684700,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:37.230008+00:00"
+  },
+  {
+    "vacancy_id": 96610425,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:36.145612+00:00"
+  },
+  {
+    "vacancy_id": 100585662,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:33.090777+00:00"
+  },
+  {
+    "vacancy_id": 100592070,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:31.982005+00:00"
+  },
+  {
+    "vacancy_id": 101514782,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:33.733546+00:00"
+  },
+  {
+    "vacancy_id": 101741848,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:31.410167+00:00"
+  },
+  {
+    "vacancy_id": 101951553,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:30.166788+00:00"
+  },
+  {
+    "vacancy_id": 102211426,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:28.937702+00:00"
+  },
+  {
+    "vacancy_id": 102345845,
+    "grade": "junior",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:26.693877+00:00"
+  },
+  {
+    "vacancy_id": 102653602,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:30.134451+00:00"
+  },
+  {
+    "vacancy_id": 103058156,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:29.207189+00:00"
+  },
+  {
+    "vacancy_id": 103988388,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:28.154265+00:00"
+  },
+  {
+    "vacancy_id": 103989947,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:26.700957+00:00"
+  },
+  {
+    "vacancy_id": 104209024,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:25.492983+00:00"
+  },
+  {
+    "vacancy_id": 104381719,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:24.074321+00:00"
+  },
+  {
+    "vacancy_id": 104636062,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:21.518479+00:00"
+  },
+  {
+    "vacancy_id": 104870373,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:23.881635+00:00"
+  },
+  {
+    "vacancy_id": 104970252,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:21.804171+00:00"
+  },
+  {
+    "vacancy_id": 104973471,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:20.234532+00:00"
+  },
+  {
+    "vacancy_id": 105133634,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:18.696244+00:00"
+  },
+  {
+    "vacancy_id": 105404396,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:17.133162+00:00"
+  },
+  {
+    "vacancy_id": 105637960,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:20.294472+00:00"
+  },
+  {
+    "vacancy_id": 105678472,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:15.550609+00:00"
+  },
+  {
+    "vacancy_id": 105681557,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:14.598397+00:00"
+  },
+  {
+    "vacancy_id": 105865176,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:12.415904+00:00"
+  },
+  {
+    "vacancy_id": 105877498,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:09.615445+00:00"
+  },
+  {
+    "vacancy_id": 106042765,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:18.835945+00:00"
+  },
+  {
+    "vacancy_id": 106050736,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:18.159173+00:00"
+  },
+  {
+    "vacancy_id": 106086203,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:08.357427+00:00"
+  },
+  {
+    "vacancy_id": 106088180,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:07.493720+00:00"
+  },
+  {
+    "vacancy_id": 106117988,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:06.080500+00:00"
+  },
+  {
+    "vacancy_id": 106123092,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:04.497733+00:00"
+  },
+  {
+    "vacancy_id": 106129880,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:02.569579+00:00"
+  },
+  {
+    "vacancy_id": 106133280,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:01.586813+00:00"
+  },
+  {
+    "vacancy_id": 106134233,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:00.322422+00:00"
+  },
+  {
+    "vacancy_id": 106138630,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:59.292451+00:00"
+  },
+  {
+    "vacancy_id": 106333356,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:17.440262+00:00"
+  },
+  {
+    "vacancy_id": 106350000,
+    "grade": "junior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:15.745605+00:00"
+  },
+  {
+    "vacancy_id": 106376882,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:57.981845+00:00"
+  },
+  {
+    "vacancy_id": 106379403,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:56.170875+00:00"
+  },
+  {
+    "vacancy_id": 106402352,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:52.743787+00:00"
+  },
+  {
+    "vacancy_id": 106412152,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:51.299978+00:00"
+  },
+  {
+    "vacancy_id": 106430110,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:49.889349+00:00"
+  },
+  {
+    "vacancy_id": 106438196,
+    "grade": "junior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:48.511642+00:00"
+  },
+  {
+    "vacancy_id": 106440486,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:46.645479+00:00"
+  },
+  {
+    "vacancy_id": 106463824,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:45.544875+00:00"
+  },
+  {
+    "vacancy_id": 106466112,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:44.847229+00:00"
+  },
+  {
+    "vacancy_id": 106506919,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:14.875587+00:00"
+  },
+  {
+    "vacancy_id": 106521044,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:13.610108+00:00"
+  },
+  {
+    "vacancy_id": 106523905,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:11.790175+00:00"
+  },
+  {
+    "vacancy_id": 106535950,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:50.296766+00:00"
+  },
+  {
+    "vacancy_id": 106548278,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:48.285505+00:00"
+  },
+  {
+    "vacancy_id": 106549036,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:47.045654+00:00"
+  },
+  {
+    "vacancy_id": 106559178,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:46.227862+00:00"
+  },
+  {
+    "vacancy_id": 106570569,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:44.998365+00:00"
+  },
+  {
+    "vacancy_id": 106575334,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:43.341235+00:00"
+  },
+  {
+    "vacancy_id": 106577257,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:42.174738+00:00"
+  },
+  {
+    "vacancy_id": 106587281,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:44.036912+00:00"
+  },
+  {
+    "vacancy_id": 106590542,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:10.545540+00:00"
+  },
+  {
+    "vacancy_id": 106594031,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:10.088990+00:00"
+  },
+  {
+    "vacancy_id": 106619212,
+    "grade": "junior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:41.004666+00:00"
+  },
+  {
+    "vacancy_id": 106633548,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:39.305267+00:00"
+  },
+  {
+    "vacancy_id": 106638022,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:34.845277+00:00"
+  },
+  {
+    "vacancy_id": 106647836,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:33.062921+00:00"
+  },
+  {
+    "vacancy_id": 106648720,
+    "grade": "lead",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:31.857324+00:00"
+  },
+  {
+    "vacancy_id": 106653125,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:30.189955+00:00"
+  },
+  {
+    "vacancy_id": 106662739,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:26.964860+00:00"
+  },
+  {
+    "vacancy_id": 106671713,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:25.533729+00:00"
+  },
+  {
+    "vacancy_id": 106698399,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:42.339552+00:00"
+  },
+  {
+    "vacancy_id": 106706955,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:41.250009+00:00"
+  },
+  {
+    "vacancy_id": 106737369,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:38.482288+00:00"
+  },
+  {
+    "vacancy_id": 106796635,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:08.526625+00:00"
+  },
+  {
+    "vacancy_id": 106824149,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:23.789848+00:00"
+  },
+  {
+    "vacancy_id": 106824350,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:21.737893+00:00"
+  },
+  {
+    "vacancy_id": 106828035,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:20.507869+00:00"
+  },
+  {
+    "vacancy_id": 106830009,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:18.276862+00:00"
+  },
+  {
+    "vacancy_id": 106832145,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:15.684411+00:00"
+  },
+  {
+    "vacancy_id": 106843115,
+    "grade": "senior",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:14.652792+00:00"
+  },
+  {
+    "vacancy_id": 106855281,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:12.655224+00:00"
+  },
+  {
+    "vacancy_id": 106861036,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:11.429591+00:00"
+  },
+  {
+    "vacancy_id": 106868540,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:09.529020+00:00"
+  },
+  {
+    "vacancy_id": 106877454,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:37.559357+00:00"
+  },
+  {
+    "vacancy_id": 106902842,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:36.780731+00:00"
+  },
+  {
+    "vacancy_id": 106906004,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:35.817697+00:00"
+  },
+  {
+    "vacancy_id": 106920713,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:34.331193+00:00"
+  },
+  {
+    "vacancy_id": 106921350,
+    "grade": "senior",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:32.257111+00:00"
+  },
+  {
+    "vacancy_id": 106995113,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:30.988950+00:00"
+  },
+  {
+    "vacancy_id": 106996312,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:29.636740+00:00"
+  },
+  {
+    "vacancy_id": 107005569,
+    "grade": "junior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:28.325920+00:00"
+  },
+  {
+    "vacancy_id": 107005863,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:27.223475+00:00"
+  },
+  {
+    "vacancy_id": 107017983,
+    "grade": "junior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:26.064884+00:00"
+  },
+  {
+    "vacancy_id": 107027586,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:07.769791+00:00"
+  },
+  {
+    "vacancy_id": 107045223,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:06.801153+00:00"
+  },
+  {
+    "vacancy_id": 107097555,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:08.277121+00:00"
+  },
+  {
+    "vacancy_id": 107100513,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:07.476123+00:00"
+  },
+  {
+    "vacancy_id": 107100563,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:06.560753+00:00"
+  },
+  {
+    "vacancy_id": 107108101,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:05.188056+00:00"
+  },
+  {
+    "vacancy_id": 107116399,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:04.202024+00:00"
+  },
+  {
+    "vacancy_id": 107123335,
+    "grade": "junior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:02.626147+00:00"
+  },
+  {
+    "vacancy_id": 107137311,
+    "grade": "middle",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:25.121914+00:00"
+  },
+  {
+    "vacancy_id": 107137357,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:01.782851+00:00"
+  },
+  {
+    "vacancy_id": 107145857,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:48:00.183525+00:00"
+  },
+  {
+    "vacancy_id": 107154503,
+    "grade": "lead",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:47:58.647033+00:00"
+  },
+  {
+    "vacancy_id": 107156802,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:47:57.101491+00:00"
+  },
+  {
+    "vacancy_id": 107157520,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:47:55.430381+00:00"
+  },
+  {
+    "vacancy_id": 107158361,
+    "grade": "junior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:47:54.709463+00:00"
+  },
+  {
+    "vacancy_id": 107159429,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:22.820382+00:00"
+  },
+  {
+    "vacancy_id": 107159497,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:21.089990+00:00"
+  },
+  {
+    "vacancy_id": 107163382,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:18.705655+00:00"
+  },
+  {
+    "vacancy_id": 107174797,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:17.370853+00:00"
+  },
+  {
+    "vacancy_id": 107178471,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:15.754053+00:00"
+  },
+  {
+    "vacancy_id": 107178911,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:15.166979+00:00"
+  },
+  {
+    "vacancy_id": 107179819,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:13.366841+00:00"
+  },
+  {
+    "vacancy_id": 107185025,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:11.378360+00:00"
+  },
+  {
+    "vacancy_id": 107185689,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:07.987068+00:00"
+  },
+  {
+    "vacancy_id": 107187353,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:05.559329+00:00"
+  },
+  {
+    "vacancy_id": 107187983,
+    "grade": "lead",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:03.858570+00:00"
+  },
+  {
+    "vacancy_id": 107188817,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:02.630216+00:00"
+  },
+  {
+    "vacancy_id": 107191348,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:53:01.563661+00:00"
+  },
+  {
+    "vacancy_id": 107192182,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:59.934335+00:00"
+  },
+  {
+    "vacancy_id": 107196286,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:58.358099+00:00"
+  },
+  {
+    "vacancy_id": 107196523,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:57.286691+00:00"
+  },
+  {
+    "vacancy_id": 107198611,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:56.277730+00:00"
+  },
+  {
+    "vacancy_id": 107199831,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:50.929463+00:00"
+  },
+  {
+    "vacancy_id": 107202758,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:48.620405+00:00"
+  },
+  {
+    "vacancy_id": 107211465,
+    "grade": "senior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:47.524643+00:00"
+  },
+  {
+    "vacancy_id": 107211753,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:44.078475+00:00"
+  },
+  {
+    "vacancy_id": 107214245,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:42.840388+00:00"
+  },
+  {
+    "vacancy_id": 107215171,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:42.052396+00:00"
+  },
+  {
+    "vacancy_id": 107215774,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:40.537931+00:00"
+  },
+  {
+    "vacancy_id": 107215872,
+    "grade": "junior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:39.099245+00:00"
+  },
+  {
+    "vacancy_id": 107230635,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:05.051386+00:00"
+  },
+  {
+    "vacancy_id": 107246784,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:03.908838+00:00"
+  },
+  {
+    "vacancy_id": 107248501,
+    "grade": "middle",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:52:01.291757+00:00"
+  },
+  {
+    "vacancy_id": 107251431,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:51:59.876710+00:00"
+  },
+  {
+    "vacancy_id": 107252177,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:51:57.830169+00:00"
+  },
+  {
+    "vacancy_id": 107255173,
+    "grade": "senior",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:51:56.467867+00:00"
+  },
+  {
+    "vacancy_id": 107256703,
+    "grade": "lead",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:51:55.433973+00:00"
+  },
+  {
+    "vacancy_id": 107257297,
+    "grade": "senior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:47.078876+00:00"
+  },
+  {
+    "vacancy_id": 107257345,
+    "grade": "junior",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:45.184579+00:00"
+  },
+  {
+    "vacancy_id": 107259790,
+    "grade": "middle",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:44.435429+00:00"
+  },
+  {
+    "vacancy_id": 107263691,
+    "grade": "senior",
+    "work_format": "гибрид",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:43.399642+00:00"
+  },
+  {
+    "vacancy_id": 107267167,
+    "grade": "middle",
+    "work_format": "не указано",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:41.746462+00:00"
+  },
+  {
+    "vacancy_id": 107268519,
+    "grade": "junior",
+    "work_format": "удалённо",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:49:40.736444+00:00"
+  },
+  {
+    "vacancy_id": 107275588,
+    "grade": "lead",
+    "work_format": "офис",
+    "model": "laya:322m-multilingual-bf16",
+    "answered_at": "2026-12-14T07:47:53.799502+00:00"
+  }
+]

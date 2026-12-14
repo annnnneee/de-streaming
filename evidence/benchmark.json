@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-14T07:44:59.069245+00:00",
+  "model": "laya:322m-multilingual-bf16",
+  "batch_sha256": "8fcecb32fab54df59a69b677d8bf7a6f2f7b6e526100ef78af0fc7af1aa83218",
+  "chunk_chars": 1800,
+  "backend_version": {
+    "version": "0.40.22"
+  },
+  "model_inventory": {
+    "models": [
+      {
+        "name": "laya:322m-multilingual-bf16",
+        "model": "laya:322m-multilingual-bf16",
+        "modified_at": "2026-12-14T10:29:23.480004702+03:00",
+        "size": 658415141,
+        "digest": "c1242e4a83f0e1cb58f0f191a65bbc5d3306fae274d152b8229ec574999d465d",
+        "details": {
+          "parent_model": "laya:322m-multilingual-bf16",
+          "format": "gguf",
+          "family": "modern-bert",
+          "families": [
+            "modern-bert"
+          ],
+          "parameter_size": "321.71M",
+          "quantization_level": "BF16",
+          "context_length": 8192,
+          "embedding_length": 768,
+          "runner": "llamacpp"
+        },
+        "capabilities": [
+          "decision"
+        ]
+      },
+      {
+        "name": "kev:0.8b-q8_0",
+        "model": "kev:0.8b-q8_0",
+        "modified_at": "2026-12-14T10:19:39.881082762+03:00",
+        "size": 812429182,
+        "digest": "a2f47e09befbeaf7548572310d46f794b05c010a20ea5e64e9947eb479c23b31",
+        "details": {
+          "parent_model": "kev-0.8b-Q8_0.gguf",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "752.92M",
+          "quantization_level": "Q8_0",
+          "context_length": 262144,
+          "embedding_length": 1024,
+          "runner": "llamacpp"
+        },
+        "capabilities": [
+          "decision"
+        ]
+      }
+    ]
+  },
+  "count": 20,
+  "changed": 11,
+  "whole_seconds": 26.70176916779019,
+  "chunks_seconds": 30.093208040576428,
+  "time_ratio": 1.12701176657902,
+  "selection": "20 longest cleaned descriptions within selected batch",
+  "warmup_excluded": true,
+  "alternating_order": true,
+  "reference_matches": {
+    "whole": 14,
+    "chunks": 13
+  },
+  "decision": {
+    "use_chunks": false,
+    "reason": "На 20 длинных вакансиях целый текст дал 14 совпадений с контрольной разметкой, нарезка — 13. Нарезка изменила 11 ответов и увеличила время в 1.13 раза. Выбран целый текст.",
+    "at": "2026-12-14T07:47:33.897435+00:00"
+  }
+}

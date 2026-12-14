@@ -1,0 +1,13 @@
+{
+  "run_id": "20261214-104247-67713d",
+  "vacancies_topic": "vacancies-20261214-104247-67713d",
+  "answers_topic": "answers-20261214-104247-67713d",
+  "decision_group": "decision-20261214-104247-67713d",
+  "sink_group": "sink-20261214-104247-67713d",
+  "table": "streaming.answers_20261214_104247_67713d",
+  "count": 150,
+  "model": "laya:322m-multilingual-bf16",
+  "created_at": "2026-12-14T07:42:47.940433+00:00",
+  "table_location": "s3://de-lakehouse/20261209-200756-e32652/streaming/answers_20261214_104247_67713d",
+  "catalog": "same SQLite catalog as HW6"
+}

@@ -1,0 +1,156 @@
+Iceberg 0/150, offset 0, LAG 0, до Iceberg 0
+Iceberg 0/150, offset 1, LAG 149, до Iceberg 150
+Iceberg 3/150, offset 3, LAG 147, до Iceberg 147
+Iceberg 4/150, offset 4, LAG 146, до Iceberg 146
+Iceberg 5/150, offset 6, LAG 144, до Iceberg 145
+Iceberg 6/150, offset 8, LAG 142, до Iceberg 144
+Iceberg 9/150, offset 10, LAG 140, до Iceberg 141
+Iceberg 11/150, offset 12, LAG 138, до Iceberg 139
+Iceberg 14/150, offset 14, LAG 136, до Iceberg 136
+Iceberg 15/150, offset 15, LAG 135, до Iceberg 135
+Iceberg 16/150, offset 16, LAG 134, до Iceberg 134
+Iceberg 18/150, offset 18, LAG 132, до Iceberg 132
+Iceberg 18/150, offset 19, LAG 131, до Iceberg 132
+Iceberg 20/150, offset 20, LAG 130, до Iceberg 130
+Iceberg 21/150, offset 22, LAG 128, до Iceberg 129
+Iceberg 23/150, offset 23, LAG 127, до Iceberg 127
+Iceberg 23/150, offset 24, LAG 126, до Iceberg 127
+Iceberg 24/150, offset 25, LAG 125, до Iceberg 126
+Iceberg 26/150, offset 26, LAG 124, до Iceberg 124
+Iceberg 27/150, offset 28, LAG 122, до Iceberg 123
+Iceberg 28/150, offset 28, LAG 122, до Iceberg 122
+Iceberg 28/150, offset 29, LAG 121, до Iceberg 122
+Iceberg 30/150, offset 31, LAG 119, до Iceberg 120
+Iceberg 32/150, offset 32, LAG 118, до Iceberg 118
+Iceberg 34/150, offset 35, LAG 115, до Iceberg 116
+Iceberg 36/150, offset 36, LAG 114, до Iceberg 114
+Iceberg 38/150, offset 38, LAG 112, до Iceberg 112
+Iceberg 39/150, offset 39, LAG 111, до Iceberg 111
+Iceberg 40/150, offset 40, LAG 110, до Iceberg 110
+Iceberg 42/150, offset 42, LAG 108, до Iceberg 108
+Iceberg 44/150, offset 44, LAG 106, до Iceberg 106
+Iceberg 46/150, offset 46, LAG 104, до Iceberg 104
+Iceberg 47/150, offset 47, LAG 103, до Iceberg 103
+Iceberg 49/150, offset 50, LAG 100, до Iceberg 101
+Iceberg 50/150, offset 51, LAG 99, до Iceberg 100
+Iceberg 53/150, offset 53, LAG 97, до Iceberg 97
+Iceberg 55/150, offset 55, LAG 95, до Iceberg 95
+Iceberg 57/150, offset 57, LAG 93, до Iceberg 93
+Iceberg 58/150, offset 58, LAG 92, до Iceberg 92
+Iceberg 59/150, offset 60, LAG 90, до Iceberg 91
+Iceberg 63/150, offset 63, LAG 87, до Iceberg 87
+Iceberg 64/150, offset 65, LAG 85, до Iceberg 86
+Iceberg 65/150, offset 65, LAG 85, до Iceberg 85
+Iceberg 67/150, offset 68, LAG 82, до Iceberg 83
+Iceberg 70/150, offset 70, LAG 80, до Iceberg 80
+Iceberg 72/150, offset 73, LAG 77, до Iceberg 78
+Iceberg 74/150, offset 75, LAG 75, до Iceberg 76
+Сервис модели принудительно остановлен: SIGKILL, offset 75
+
+GROUP                           TOPIC                            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-20261214-104247-67713d vacancies-20261214-104247-67713d 0          75              150             75              rdkafka-2fed5833-c6a0-4072-9873-f40ac66ef84c /192.168.16.1   rdkafka
+
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+
+GROUP                           TOPIC                            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-20261214-104247-67713d vacancies-20261214-104247-67713d 0          75              150             75              -               -               -
+
+Consumer group 'decision-20261214-104247-67713d' has no active members.
+
+Сервис перезапущен с той же группой, пауза: 124.6 с
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 75/150, offset 75, LAG 75, до Iceberg 75
+Iceberg 76/150, offset 77, LAG 73, до Iceberg 74
+Iceberg 79/150, offset 80, LAG 70, до Iceberg 71
+Iceberg 81/150, offset 81, LAG 69, до Iceberg 69
+Iceberg 83/150, offset 84, LAG 66, до Iceberg 67
+Iceberg 86/150, offset 87, LAG 63, до Iceberg 64
+Iceberg 88/150, offset 88, LAG 62, до Iceberg 62
+Iceberg 91/150, offset 91, LAG 59, до Iceberg 59
+Iceberg 93/150, offset 94, LAG 56, до Iceberg 57
+Iceberg 95/150, offset 96, LAG 54, до Iceberg 55
+Iceberg 97/150, offset 97, LAG 53, до Iceberg 53
+Iceberg 99/150, offset 99, LAG 51, до Iceberg 51
+Iceberg 100/150, offset 101, LAG 49, до Iceberg 50
+Iceberg 102/150, offset 102, LAG 48, до Iceberg 48
+Iceberg 103/150, offset 104, LAG 46, до Iceberg 47
+Iceberg 105/150, offset 107, LAG 43, до Iceberg 45
+Iceberg 108/150, offset 110, LAG 40, до Iceberg 42
+Iceberg 111/150, offset 111, LAG 39, до Iceberg 39
+Iceberg 112/150, offset 113, LAG 37, до Iceberg 38
+Iceberg 113/150, offset 114, LAG 36, до Iceberg 37
+Iceberg 116/150, offset 116, LAG 34, до Iceberg 34
+Iceberg 118/150, offset 119, LAG 31, до Iceberg 32
+Iceberg 121/150, offset 121, LAG 29, до Iceberg 29
+Iceberg 122/150, offset 122, LAG 28, до Iceberg 28
+Iceberg 123/150, offset 124, LAG 26, до Iceberg 27
+Iceberg 126/150, offset 127, LAG 23, до Iceberg 24
+Iceberg 128/150, offset 128, LAG 22, до Iceberg 22
+Iceberg 130/150, offset 131, LAG 19, до Iceberg 20
+Iceberg 134/150, offset 135, LAG 15, до Iceberg 16
+Iceberg 137/150, offset 137, LAG 13, до Iceberg 13
+Iceberg 139/150, offset 140, LAG 10, до Iceberg 11
+Iceberg 142/150, offset 143, LAG 7, до Iceberg 8
+Iceberg 144/150, offset 145, LAG 5, до Iceberg 6
+Iceberg 148/150, offset 148, LAG 2, до Iceberg 2
+Iceberg 150/150, offset 150, LAG 0, до Iceberg 0
+
+GROUP                           TOPIC                            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-20261214-104247-67713d vacancies-20261214-104247-67713d 0          150             150             0               -               -               -
+
+Consumer group 'decision-20261214-104247-67713d' has no active members.
+
+Скорость с паузой: 24.91 вакансий/мин
+Скорость без паузы: 38.02 вакансий/мин
+Код завершения: 0

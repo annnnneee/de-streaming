@@ -1,0 +1,5 @@
+
+GROUP                           TOPIC                            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-20261214-104247-67713d vacancies-20261214-104247-67713d 0          75              150             75              -               -               -
+
+Consumer group 'decision-20261214-104247-67713d' has no active members.

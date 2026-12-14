@@ -1,0 +1,2019 @@
+[
+  {
+    "vacancy_id": 107198611,
+    "name": "Backend Python Developer (Django)",
+    "chars": 7041,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 1.9123660000041127,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.2387331816417527,
+                "гибрид": 0.12424559713673464,
+                "удалённо": 0.33347968976891595,
+                "не указано": 0.30354153145259666
+              },
+              "confidence": 0.11130625302522128
+            }
+          },
+          "seconds": 1.9123660000041127,
+          "usage": {
+            "input_tokens": 1861,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.9133164999075234
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 2.527280541835353,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.15979141218159315,
+                "гибрид": 0.07098962411858314,
+                "удалённо": 0.2447544950683479,
+                "не указано": 0.5244644686314758
+              },
+              "confidence": 0.3659526248419677
+            }
+          },
+          "seconds": 0.7045464168768376,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.3734348523357734,
+                "гибрид": 0.029639892705055258,
+                "удалённо": 0.3687351114886172,
+                "не указано": 0.2281901434705541
+              },
+              "confidence": 0.16457980311436451
+            }
+          },
+          "seconds": 0.5023146669846028,
+          "usage": {
+            "input_tokens": 563,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.15851417771702336,
+                "гибрид": 0.08294233739930665,
+                "удалённо": 0.5011534037054274,
+                "не указано": 0.2573900811782425
+              },
+              "confidence": 0.3348712049405698
+            }
+          },
+          "seconds": 0.7254583749454468,
+          "usage": {
+            "input_tokens": 549,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.3866297320545352,
+                "гибрид": 0.11022760289156233,
+                "удалённо": 0.37879290803858257,
+                "не указано": 0.1243497570153198
+              },
+              "confidence": 0.18217297607271363
+            }
+          },
+          "seconds": 0.5949610830284655,
+          "usage": {
+            "input_tokens": 524,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 2.5289699169807136
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106633548,
+    "name": "Python\\Go разработчик",
+    "chars": 6144,
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 2.3044248335063457,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.3203507588293403,
+                "гибрид": 0.06107689037350932,
+                "удалённо": 0.40320510768829987,
+                "не указано": 0.21536724310885058
+              },
+              "confidence": 0.20427347691773315
+            }
+          },
+          "seconds": 0.618323041126132,
+          "usage": {
+            "input_tokens": 545,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.23113416476200252,
+                "гибрид": 0.2292143030161094,
+                "удалённо": 0.3114339838018553,
+                "не указано": 0.2282175484200328
+              },
+              "confidence": 0.0819119784024737
+            }
+          },
+          "seconds": 0.6725410420913249,
+          "usage": {
+            "input_tokens": 564,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.07118536139964374,
+                "гибрид": 0.19555925871530408,
+                "удалённо": 0.3523486613291222,
+                "не указано": 0.38090671855592995
+              },
+              "confidence": 0.17454229140790659
+            }
+          },
+          "seconds": 0.648911917116493,
+          "usage": {
+            "input_tokens": 542,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.1611506088945724,
+                "гибрид": 0.14601118219718826,
+                "удалённо": 0.5657953825529753,
+                "не указано": 0.127042826355264
+              },
+              "confidence": 0.4210605100706338
+            }
+          },
+          "seconds": 0.3646488331723958,
+          "usage": {
+            "input_tokens": 296,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 2.3066870828624815
+    },
+    "whole": {
+      "work_format": "офис",
+      "seconds": 2.088493957882747,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.4874901156878082,
+                "гибрид": 0.052855692260105995,
+                "удалённо": 0.18324573404359387,
+                "не указано": 0.2764084580084921
+              },
+              "confidence": 0.3166534875837443
+            }
+          },
+          "seconds": 2.088493957882747,
+          "usage": {
+            "input_tokens": 1599,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 2.0894707918632776
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107211465,
+    "name": "Senior Python Engineer",
+    "chars": 5861,
+    "whole": {
+      "work_format": "не указано",
+      "seconds": 1.555164207937196,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.30553720199869316,
+                "гибрид": 0.08612428014830192,
+                "удалённо": 0.13919912659820777,
+                "не указано": 0.4691393912547971
+              },
+              "confidence": 0.2921858550063961
+            }
+          },
+          "seconds": 1.555164207937196,
+          "usage": {
+            "input_tokens": 1229,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.5559962091501802
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.8189004159066826,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.47272666191973695,
+                "гибрид": 0.04515378597220434,
+                "удалённо": 0.2123122132156425,
+                "не указано": 0.26980733889241626
+              },
+              "confidence": 0.29696888255964926
+            }
+          },
+          "seconds": 0.46109808306209743,
+          "usage": {
+            "input_tokens": 439,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.822552046541446,
+                "гибрид": 0.03919041158026133,
+                "удалённо": 0.09365213788776715,
+                "не указано": 0.04460540399052541
+              },
+              "confidence": 0.7634027287219279
+            }
+          },
+          "seconds": 0.5309226668905467,
+          "usage": {
+            "input_tokens": 454,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.12363365771226299,
+                "гибрид": 0.13756161652544663,
+                "удалённо": 0.5594327588120178,
+                "не указано": 0.17937196695027255
+              },
+              "confidence": 0.41257701174935707
+            }
+          },
+          "seconds": 0.5690619999077171,
+          "usage": {
+            "input_tokens": 462,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.0018909410686237438,
+                "гибрид": 0.03151858255862425,
+                "удалённо": 0.904906767230726,
+                "не указано": 0.06168370914202595
+              },
+              "confidence": 0.8732090229743014
+            }
+          },
+          "seconds": 0.2578176660463214,
+          "usage": {
+            "input_tokens": 216,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.8205220829695463
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106653125,
+    "name": "Strong Senior Python Engineer",
+    "chars": 5757,
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.803975917166099,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.286105756367403,
+                "гибрид": 0.05540787936830927,
+                "удалённо": 0.3337317356490368,
+                "не указано": 0.3247546286152508
+              },
+              "confidence": 0.11164231419871573
+            }
+          },
+          "seconds": 0.5340036661364138,
+          "usage": {
+            "input_tokens": 448,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8678437444728044,
+                "гибрид": 0.03131644566377,
+                "удалённо": 0.06454427677548359,
+                "не указано": 0.03629553308794178
+              },
+              "confidence": 0.8237916592970725
+            }
+          },
+          "seconds": 0.5114388749934733,
+          "usage": {
+            "input_tokens": 450,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.3360347742291922,
+                "гибрид": 0.06878176624893881,
+                "удалённо": 0.4999672600237668,
+                "не указано": 0.09521619949810227
+              },
+              "confidence": 0.3332896800316891
+            }
+          },
+          "seconds": 0.5376876671798527,
+          "usage": {
+            "input_tokens": 467,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.007041125177079159,
+                "гибрид": 0.11334324385488108,
+                "удалённо": 0.7538843824027184,
+                "не указано": 0.1257312485653214
+              },
+              "confidence": 0.6718458432036245
+            }
+          },
+          "seconds": 0.22084570885635912,
+          "usage": {
+            "input_tokens": 193,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.8173263329081237
+    },
+    "whole": {
+      "work_format": "не указано",
+      "seconds": 1.5604349169880152,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.0814184126705937,
+                "гибрид": 0.028893363277809888,
+                "удалённо": 0.18022347574298025,
+                "не указано": 0.7094647483086163
+              },
+              "confidence": 0.6126196644114884
+            }
+          },
+          "seconds": 1.5604349169880152,
+          "usage": {
+            "input_tokens": 1213,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.5622214579489082
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106379403,
+    "name": "Go/Python developer (с Kubernetes) в команду DevCore сервиса путешествий",
+    "chars": 4950,
+    "whole": {
+      "work_format": "не указано",
+      "seconds": 1.4290291250217706,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.29415801179779894,
+                "гибрид": 0.08443453535296479,
+                "удалённо": 0.2984780435461642,
+                "не указано": 0.3229294093030721
+              },
+              "confidence": 0.09723921240409616
+            }
+          },
+          "seconds": 1.4290291250217706,
+          "usage": {
+            "input_tokens": 1340,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.4297862499952316
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.8182285821530968,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.09489226063150288,
+                "гибрид": 0.1337968538777637,
+                "удалённо": 0.310929251223176,
+                "не указано": 0.4603816342675574
+              },
+              "confidence": 0.28050884569007656
+            }
+          },
+          "seconds": 0.7822379160206765,
+          "usage": {
+            "input_tokens": 542,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.1394261446428179,
+                "гибрид": 0.09813885142823912,
+                "удалённо": 0.28495736201866256,
+                "не указано": 0.47747764191028047
+              },
+              "confidence": 0.3033035225470406
+            }
+          },
+          "seconds": 0.6315037910826504,
+          "usage": {
+            "input_tokens": 573,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.2542762228724539,
+                "гибрид": 0.1508326752509044,
+                "удалённо": 0.3042588539175597,
+                "не указано": 0.29063224795908205
+              },
+              "confidence": 0.07234513855674625
+            }
+          },
+          "seconds": 0.4044868750497699,
+          "usage": {
+            "input_tokens": 479,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.8195467088371515
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 96610425,
+    "name": "Middle Python-разработчик",
+    "chars": 4340,
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.6352355831768364,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.08339842045974312,
+                "гибрид": 0.625086226301126,
+                "удалённо": 0.034035599360682886,
+                "не указано": 0.25747975387844807
+              },
+              "confidence": 0.5001149684015013
+            }
+          },
+          "seconds": 0.4697820420842618,
+          "usage": {
+            "input_tokens": 525,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9103262264636742,
+                "гибрид": 0.06130659983365634,
+                "удалённо": 0.014806494829410054,
+                "не указано": 0.013560678873259291
+              },
+              "confidence": 0.8804349686182323
+            }
+          },
+          "seconds": 0.784796749940142,
+          "usage": {
+            "input_tokens": 593,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9746178769237692,
+                "гибрид": 0.018792941757049732,
+                "удалённо": 0.0024946570792291163,
+                "не указано": 0.004094524239951754
+              },
+              "confidence": 0.9661571692316923
+            }
+          },
+          "seconds": 0.38065679115243256,
+          "usage": {
+            "input_tokens": 332,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.6369143340270966
+    },
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.4224128751084208,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.4871820906451158,
+                "гибрид": 0.3096069238241731,
+                "удалённо": 0.05184105114312022,
+                "не указано": 0.1513699343875909
+              },
+              "confidence": 0.31624278752682106
+            }
+          },
+          "seconds": 1.4224128751084208,
+          "usage": {
+            "input_tokens": 1216,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.4232422919012606
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107185025,
+    "name": "Инженер-программист АСУ (АСУТП,Python, Machine vision)/Automation Control Systems Software Developer",
+    "chars": 4207,
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.525961333187297,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.49328957128591544,
+                "гибрид": 0.16281859325460077,
+                "удалённо": 0.06280859750497084,
+                "не указано": 0.281083237954513
+              },
+              "confidence": 0.32438609504788724
+            }
+          },
+          "seconds": 1.525961333187297,
+          "usage": {
+            "input_tokens": 1236,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.526619458105415
+    },
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.67460154206492,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.04465114151731637,
+                "гибрид": 0.394868371134859,
+                "удалённо": 0.27474939749665117,
+                "не указано": 0.2857310898511733
+              },
+              "confidence": 0.193157828179812
+            }
+          },
+          "seconds": 0.6499937500339001,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9838056555723268,
+                "гибрид": 0.0020326512016503318,
+                "удалённо": 0.0038443323935989254,
+                "не указано": 0.010317360832423957
+              },
+              "confidence": 0.9784075407631024
+            }
+          },
+          "seconds": 0.6799155420158058,
+          "usage": {
+            "input_tokens": 609,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.3067041511699835,
+                "гибрид": 0.030672169161683766,
+                "удалённо": 0.07788570055269982,
+                "не указано": 0.584737979115633
+              },
+              "confidence": 0.44631730548751064
+            }
+          },
+          "seconds": 0.3446922500152141,
+          "usage": {
+            "input_tokens": 322,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.6761389579623938
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107256703,
+    "name": "Разработчик Java, Rust, Golang, Python (Middle)",
+    "chars": 4056,
+    "chunks": {
+      "work_format": "офис",
+      "seconds": 1.4394435009453446,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.16177353708303827,
+                "гибрид": 0.17579830338576366,
+                "удалённо": 0.2673754856653191,
+                "не указано": 0.3950526738658789
+              },
+              "confidence": 0.19340356515450519
+            }
+          },
+          "seconds": 0.5921097088139504,
+          "usage": {
+            "input_tokens": 561,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.08727753873518011,
+                "гибрид": 0.12708320307144402,
+                "удалённо": 0.1722565142554845,
+                "не указано": 0.6133827439378914
+              },
+              "confidence": 0.48451032525052184
+            }
+          },
+          "seconds": 0.5998224171344191,
+          "usage": {
+            "input_tokens": 554,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.5177223997281998,
+                "гибрид": 0.07779960999289216,
+                "удалённо": 0.1702360091258062,
+                "не указано": 0.2342419811531019
+              },
+              "confidence": 0.3569631996375997
+            }
+          },
+          "seconds": 0.24751137499697506,
+          "usage": {
+            "input_tokens": 252,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.4406535001471639
+    },
+    "whole": {
+      "work_format": "не указано",
+      "seconds": 1.2533858339302242,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.1298060758173013,
+                "гибрид": 0.125222916554882,
+                "удалённо": 0.17118836847770144,
+                "не указано": 0.5737826391501152
+              },
+              "confidence": 0.4317101855334869
+            }
+          },
+          "seconds": 1.2533858339302242,
+          "usage": {
+            "input_tokens": 1117,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.254411790985614
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 105865176,
+    "name": "Tech Lead Python Developer",
+    "chars": 3883,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 1.306372124934569,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.2959065176245793,
+                "гибрид": 0.0936353502240584,
+                "удалённо": 0.49780835234376974,
+                "не указано": 0.11264977980759242
+              },
+              "confidence": 0.3304111364583597
+            }
+          },
+          "seconds": 1.306372124934569,
+          "usage": {
+            "input_tokens": 1082,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.3069603750482202
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.4398563739378005,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9666385242154408,
+                "гибрид": 0.001758613756352203,
+                "удалённо": 0.021921538682615104,
+                "не указано": 0.009681323345591674
+              },
+              "confidence": 0.9555180322872544
+            }
+          },
+          "seconds": 0.6176378328818828,
+          "usage": {
+            "input_tokens": 552,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.09369978367392798,
+                "гибрид": 0.03455367121333191,
+                "удалённо": 0.825922409216266,
+                "не указано": 0.04582413589647409
+              },
+              "confidence": 0.7678965456216881
+            }
+          },
+          "seconds": 0.6169702080078423,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.45991061719580584,
+                "гибрид": 0.07538910001562503,
+                "удалённо": 0.31287332628796044,
+                "не указано": 0.1518269565006088
+              },
+              "confidence": 0.27988082292774114
+            }
+          },
+          "seconds": 0.20524833304807544,
+          "usage": {
+            "input_tokens": 184,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.4412228330038488
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 102345845,
+    "name": "AI Apps Developer/JavaScript/Python",
+    "chars": 3866,
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.484161082888022,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.12897291217222787,
+                "гибрид": 0.34784476822372185,
+                "удалённо": 0.37525982773851974,
+                "не указано": 0.1479224918655307
+              },
+              "confidence": 0.16701310365135966
+            }
+          },
+          "seconds": 0.6532141249626875,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.11978018281477144,
+                "гибрид": 0.6803640699577739,
+                "удалённо": 0.038001915072135656,
+                "не указано": 0.161853832155319
+              },
+              "confidence": 0.5738187599436985
+            }
+          },
+          "seconds": 0.6012811248656362,
+          "usage": {
+            "input_tokens": 545,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.3812670452612883,
+                "гибрид": 0.047638908793467334,
+                "удалённо": 0.24808313168789908,
+                "не указано": 0.3230109142573452
+              },
+              "confidence": 0.17502272701505106
+            }
+          },
+          "seconds": 0.22966583305969834,
+          "usage": {
+            "input_tokens": 196,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.4850286659784615
+    },
+    "whole": {
+      "work_format": "гибрид",
+      "seconds": 1.3010640409775078,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.014090508472919613,
+                "гибрид": 0.921300291111582,
+                "удалённо": 0.03931589891422124,
+                "не указано": 0.02529330150127709
+              },
+              "confidence": 0.8950670548154426
+            }
+          },
+          "seconds": 1.3010640409775078,
+          "usage": {
+            "input_tokens": 1101,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.3017933750525117
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 104381719,
+    "name": "Python Developer (ML team)",
+    "chars": 3798,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 1.2542621670290828,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.28934919275445803,
+                "гибрид": 0.027834539084969506,
+                "удалённо": 0.4142895246651843,
+                "не указано": 0.2685267434953881
+              },
+              "confidence": 0.2190526995535791
+            }
+          },
+          "seconds": 1.2542621670290828,
+          "usage": {
+            "input_tokens": 1058,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.2547883749939501
+    },
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.30641116714105,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.30951569755549063,
+                "гибрид": 0.4132316216955778,
+                "удалённо": 0.09487334953918176,
+                "не указано": 0.18237933120974975
+              },
+              "confidence": 0.2176421622607704
+            }
+          },
+          "seconds": 0.5888992920517921,
+          "usage": {
+            "input_tokens": 551,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8402432697116307,
+                "гибрид": 0.013584539152996487,
+                "удалённо": 0.060496513526318955,
+                "не указано": 0.08567567760905395
+              },
+              "confidence": 0.7869910262821742
+            }
+          },
+          "seconds": 0.5624143751338124,
+          "usage": {
+            "input_tokens": 575,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.2123476284221682,
+                "гибрид": 0.045733097562170255,
+                "удалённо": 0.6573083753994292,
+                "не указано": 0.0846108986162323
+              },
+              "confidence": 0.5430778338659056
+            }
+          },
+          "seconds": 0.15509749995544553,
+          "usage": {
+            "input_tokens": 166,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.307141917059198
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106706955,
+    "name": "Разработчик Python / архитектор",
+    "chars": 3759,
+    "chunks": {
+      "work_format": "офис",
+      "seconds": 1.2528682500123978,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.2202625487279614,
+                "гибрид": 0.13504492309250138,
+                "удалённо": 0.06432258994304099,
+                "не указано": 0.5803699382364962
+              },
+              "confidence": 0.44049325098199493
+            }
+          },
+          "seconds": 0.5896449158899486,
+          "usage": {
+            "input_tokens": 582,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.965397656170401,
+                "гибрид": 0.0053193801121875495,
+                "удалённо": 0.003290345102445834,
+                "не указано": 0.02599261861496551
+              },
+              "confidence": 0.9538635415605347
+            }
+          },
+          "seconds": 0.48968179197981954,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8735246092558772,
+                "гибрид": 0.011178079132834287,
+                "удалённо": 0.036693386921329396,
+                "не указано": 0.0786039246899593
+              },
+              "confidence": 0.8313661456745028
+            }
+          },
+          "seconds": 0.17354154214262962,
+          "usage": {
+            "input_tokens": 156,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.253846916835755
+    },
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.5680571249686182,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8489059353925547,
+                "гибрид": 0.04597932605945025,
+                "удалённо": 0.03876987094514585,
+                "не указано": 0.0663448676028492
+              },
+              "confidence": 0.7985412471900729
+            }
+          },
+          "seconds": 1.5680571249686182,
+          "usage": {
+            "input_tokens": 1099,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.5687527500558645
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107246784,
+    "name": "Python developer (Senior)",
+    "chars": 3603,
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.2265181671828032,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9515109575767098,
+                "гибрид": 0.018108697855803473,
+                "удалённо": 0.015316895235274065,
+                "не указано": 0.01506344933221265
+              },
+              "confidence": 0.935347943435613
+            }
+          },
+          "seconds": 1.2265181671828032,
+          "usage": {
+            "input_tokens": 1043,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.2272627921774983
+    },
+    "chunks": {
+      "work_format": "офис",
+      "seconds": 1.395129666198045,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.3884875931121649,
+                "гибрид": 0.10540433331005004,
+                "удалённо": 0.2247645883356929,
+                "не указано": 0.28134348524209213
+              },
+              "confidence": 0.1846501241495532
+            }
+          },
+          "seconds": 0.6061242080759257,
+          "usage": {
+            "input_tokens": 563,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9986444328424282,
+                "гибрид": 0.0005132895545209977,
+                "удалённо": 0.0005351064073847068,
+                "не указано": 0.0003071711956661188
+              },
+              "confidence": 0.9981925771232376
+            }
+          },
+          "seconds": 0.6462459580507129,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.09127305887667808,
+                "гибрид": 0.1109150681155491,
+                "удалённо": 0.17732876193117653,
+                "не указано": 0.6204831110765963
+              },
+              "confidence": 0.49397748143546166
+            }
+          },
+          "seconds": 0.14275950007140636,
+          "usage": {
+            "input_tokens": 120,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.395946792094037
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 101514782,
+    "name": "Программист Python",
+    "chars": 3596,
+    "chunks": {
+      "work_format": "офис",
+      "seconds": 1.1802420420572162,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.7782429765006951,
+                "гибрид": 0.051322532130528335,
+                "удалённо": 0.11750291446015086,
+                "не указано": 0.05293157690862564
+              },
+              "confidence": 0.7043239686675934
+            }
+          },
+          "seconds": 0.6125796248670667,
+          "usage": {
+            "input_tokens": 549,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.3809655258558114,
+                "гибрид": 0.10630754025817951,
+                "удалённо": 0.12432908027997132,
+                "не указано": 0.38839785360603774
+              },
+              "confidence": 0.184530471474717
+            }
+          },
+          "seconds": 0.5676624171901494,
+          "usage": {
+            "input_tokens": 559,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.1808434999547899
+    },
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.1145837919320911,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.7328631096130477,
+                "гибрид": 0.06778195928943304,
+                "удалённо": 0.06975095395532391,
+                "не указано": 0.1296039771421954
+              },
+              "confidence": 0.6438174794840635
+            }
+          },
+          "seconds": 1.1145837919320911,
+          "usage": {
+            "input_tokens": 992,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.115101374918595
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107159497,
+    "name": "Python Backend Developer",
+    "chars": 3579,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 0.9605340829584748,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.11455259190569883,
+                "гибрид": 0.11131364012866596,
+                "удалённо": 0.5868736956022457,
+                "не указано": 0.1872600723633895
+              },
+              "confidence": 0.4491649274696609
+            }
+          },
+          "seconds": 0.9605340829584748,
+          "usage": {
+            "input_tokens": 964,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 0.9615798338782042
+    },
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.332990833092481,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.1313573525018331,
+                "гибрид": 0.37779742863243065,
+                "удалённо": 0.22725814497952046,
+                "не указано": 0.2635870738862158
+              },
+              "confidence": 0.17039657150990753
+            }
+          },
+          "seconds": 0.5624667920637876,
+          "usage": {
+            "input_tokens": 545,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.14669510493406904,
+                "гибрид": 0.09732115298565455,
+                "удалённо": 0.6401079226447622,
+                "не указано": 0.11587581943551427
+              },
+              "confidence": 0.520143896859683
+            }
+          },
+          "seconds": 0.7705240410286933,
+          "usage": {
+            "input_tokens": 533,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.333704625023529
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106830009,
+    "name": "Python Developer в CRM сопровождение",
+    "chars": 3568,
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.0734047496225685,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.17392396486384679,
+                "гибрид": 0.46681538579920456,
+                "удалённо": 0.08733074264215869,
+                "не указано": 0.2719299066947898
+              },
+              "confidence": 0.2890871810656061
+            }
+          },
+          "seconds": 0.5860805418342352,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8721285329425783,
+                "гибрид": 0.07543953253067827,
+                "удалённо": 0.03013978577184143,
+                "не указано": 0.022292148754901923
+              },
+              "confidence": 0.8295047105901044
+            }
+          },
+          "seconds": 0.4873242077883333,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.0740802080836147
+    },
+    "whole": {
+      "work_format": "офис",
+      "seconds": 1.2757190000265837,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9066770867158788,
+                "гибрид": 0.026192567158697867,
+                "удалённо": 0.05248439255131101,
+                "не указано": 0.014645953574112108
+              },
+              "confidence": 0.8755694489545051
+            }
+          },
+          "seconds": 1.2757190000265837,
+          "usage": {
+            "input_tokens": 1036,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.2761651668697596
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107185689,
+    "name": "Middle+ Python Developer",
+    "chars": 3489,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 0.9217129580210894,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.21229738602361872,
+                "гибрид": 0.12404010943044946,
+                "удалённо": 0.35844793603939173,
+                "не указано": 0.30521456850654005
+              },
+              "confidence": 0.1445972480525223
+            }
+          },
+          "seconds": 0.9217129580210894,
+          "usage": {
+            "input_tokens": 1003,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 0.9223002078942955
+    },
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.2496219999156892,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.11042925082142044,
+                "гибрид": 0.5951712577291927,
+                "удалённо": 0.13736772401465908,
+                "не указано": 0.1570317674347278
+              },
+              "confidence": 0.46022834363892356
+            }
+          },
+          "seconds": 0.6313044170383364,
+          "usage": {
+            "input_tokens": 543,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.3048550223187575,
+                "гибрид": 0.03719296980863573,
+                "удалённо": 0.6051216064580126,
+                "не указано": 0.052830401414594136
+              },
+              "confidence": 0.47349547527735014
+            }
+          },
+          "seconds": 0.6183175828773528,
+          "usage": {
+            "input_tokens": 575,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.2502099159173667
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107199831,
+    "name": "Python-разработчик",
+    "chars": 3245,
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.0913838329724967,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.08508498066704008,
+                "гибрид": 0.06619709205967088,
+                "удалённо": 0.4265613225940344,
+                "не указано": 0.4221566046792547
+              },
+              "confidence": 0.23541509679204586
+            }
+          },
+          "seconds": 0.6139064580202103,
+          "usage": {
+            "input_tokens": 573,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.03204577490456023,
+                "гибрид": 0.005588469099283289,
+                "удалённо": 0.9436199160849436,
+                "не указано": 0.018745839911212876
+              },
+              "confidence": 0.9248265547799247
+            }
+          },
+          "seconds": 0.4774773749522865,
+          "usage": {
+            "input_tokens": 460,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.092035291949287
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 0.9292412500362843,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.050186676963926466,
+                "гибрид": 0.015204977892280066,
+                "удалённо": 0.8459607932662819,
+                "не указано": 0.08864755187751167
+              },
+              "confidence": 0.7946143910217093
+            }
+          },
+          "seconds": 0.9292412500362843,
+          "usage": {
+            "input_tokens": 917,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 0.9296896669548005
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106123092,
+    "name": "Teamlead Python Developer",
+    "chars": 3235,
+    "whole": {
+      "work_format": "удалённо",
+      "seconds": 1.0673844160046428,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.28268583074319587,
+                "гибрид": 0.03684783183644623,
+                "удалённо": 0.41303265053312893,
+                "не указано": 0.26743368688722907
+              },
+              "confidence": 0.21737686737750525
+            }
+          },
+          "seconds": 1.0673844160046428,
+          "usage": {
+            "input_tokens": 902,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.0679110831115395
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "seconds": 1.1413111668080091,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.5128250764682519,
+                "гибрид": 0.06245151754241294,
+                "удалённо": 0.2190242102948277,
+                "не указано": 0.20569919569450743
+              },
+              "confidence": 0.35043343529100257
+            }
+          },
+          "seconds": 0.5040324169676751,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.024349133699376167,
+                "гибрид": 0.029563292422680357,
+                "удалённо": 0.6665432504183919,
+                "не указано": 0.27954432345955166
+              },
+              "confidence": 0.5553910005578558
+            }
+          },
+          "seconds": 0.6372787498403341,
+          "usage": {
+            "input_tokens": 448,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.1429630829952657
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 102211426,
+    "name": "Middle python developer",
+    "chars": 3108,
+    "chunks": {
+      "work_format": "гибрид",
+      "seconds": 1.0886927088722587,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.1442647817197293,
+                "гибрид": 0.12980418019151752,
+                "удалённо": 0.08580359873665545,
+                "не указано": 0.6401274393520978
+              },
+              "confidence": 0.5201699191361304
+            }
+          },
+          "seconds": 0.62585608381778,
+          "usage": {
+            "input_tokens": 581,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        },
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.3185718919060296,
+                "гибрид": 0.46000889938669604,
+                "удалённо": 0.13507253760620916,
+                "не указано": 0.08634667110106524
+              },
+              "confidence": 0.28001186584892807
+            }
+          },
+          "seconds": 0.46283662505447865,
+          "usage": {
+            "input_tokens": 460,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.0894253749866039
+    },
+    "whole": {
+      "work_format": "гибрид",
+      "seconds": 1.0138732499908656,
+      "parts": [
+        {
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.16131240813160008,
+                "гибрид": 0.5144810363774446,
+                "удалённо": 0.14970067255060923,
+                "не указано": 0.17450588294034605
+              },
+              "confidence": 0.35264138183659277
+            }
+          },
+          "seconds": 1.0138732499908656,
+          "usage": {
+            "input_tokens": 927,
+            "output_tokens": 0
+          },
+          "model": "laya:322m-multilingual-bf16"
+        }
+      ],
+      "wall_seconds": 1.0143994169775397
+    },
+    "changed": false
+  }
+]

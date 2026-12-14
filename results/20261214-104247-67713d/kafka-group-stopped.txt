@@ -1,0 +1,3 @@
+
+GROUP                           TOPIC                            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-20261214-104247-67713d vacancies-20261214-104247-67713d 0          75              150             75              rdkafka-2fed5833-c6a0-4072-9873-f40ac66ef84c /192.168.16.1   rdkafka

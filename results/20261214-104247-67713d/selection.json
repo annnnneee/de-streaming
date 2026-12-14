@@ -1,0 +1,915 @@
+{
+  "prepared_at": "2026-12-14T07:43:09.144108+00:00",
+  "silver_snapshot": 4135919137991336694,
+  "bronze_snapshot": 3215327826688791390,
+  "silver_count": 3892,
+  "unique_descriptions": 2951,
+  "selected": 150,
+  "order": "published_at DESC, vacancy_id DESC; exact description dedup; limit",
+  "description_source": "bronze.vacancies joined by vacancy_id to silver.vacancies",
+  "ids": [
+    107275588,
+    107158361,
+    107157520,
+    107156802,
+    107154503,
+    107145857,
+    107137357,
+    107123335,
+    107116399,
+    107108101,
+    107100563,
+    107100513,
+    107097555,
+    106868540,
+    106861036,
+    106855281,
+    106843115,
+    106832145,
+    106830009,
+    106828035,
+    106824350,
+    106824149,
+    106671713,
+    106662739,
+    106653125,
+    106648720,
+    106647836,
+    106638022,
+    106633548,
+    106619212,
+    106577257,
+    106575334,
+    106570569,
+    106559178,
+    106549036,
+    106548278,
+    106535950,
+    106412152,
+    106402352,
+    106379403,
+    106376882,
+    106138630,
+    106134233,
+    106133280,
+    106129880,
+    106123092,
+    106117988,
+    106088180,
+    106086203,
+    105877498,
+    105865176,
+    105681557,
+    105678472,
+    105404396,
+    105133634,
+    104973471,
+    104636062,
+    104381719,
+    104209024,
+    103989947,
+    103988388,
+    103058156,
+    102653602,
+    100592070,
+    100585662,
+    96610425,
+    94684700,
+    93233715,
+    92202389,
+    107268519,
+    107267167,
+    107263691,
+    107259790,
+    107257345,
+    107257297,
+    107256703,
+    107255173,
+    107252177,
+    107251431,
+    107248501,
+    107246784,
+    107230635,
+    107045223,
+    107027586,
+    106796635,
+    106594031,
+    106590542,
+    106523905,
+    106521044,
+    106506919,
+    106350000,
+    106333356,
+    106050736,
+    106042765,
+    105637960,
+    104970252,
+    104870373,
+    102345845,
+    102211426,
+    101951553,
+    101741848,
+    101514782,
+    93315529,
+    86299667,
+    83395419,
+    107215872,
+    107215774,
+    107215171,
+    107214245,
+    107211753,
+    107211465,
+    107202758,
+    107199831,
+    107198611,
+    107196523,
+    107196286,
+    107192182,
+    107191348,
+    107188817,
+    107187983,
+    107187353,
+    107185689,
+    107185025,
+    107179819,
+    107178911,
+    107178471,
+    107174797,
+    107163382,
+    107159497,
+    107159429,
+    107137311,
+    107017983,
+    107005863,
+    107005569,
+    106996312,
+    106995113,
+    106921350,
+    106920713,
+    106906004,
+    106902842,
+    106877454,
+    106737369,
+    106706955,
+    106698399,
+    106587281,
+    106466112,
+    106463824,
+    106440486,
+    106438196,
+    106430110
+  ],
+  "batch_sha256": "8fcecb32fab54df59a69b677d8bf7a6f2f7b6e526100ef78af0fc7af1aa83218",
+  "rows": [
+    {
+      "vacancy_id": 107275588,
+      "published_at": "2024-09-14",
+      "description_sha256": "ee5032975e0c14d5fee40aa038dbc772ce489e5795874d01dcf9947f31c567e9"
+    },
+    {
+      "vacancy_id": 107158361,
+      "published_at": "2024-09-14",
+      "description_sha256": "b68e816f2a6d377b6007db2eca963d8a6aa25d9230d3507d8b72e7d6d77baa18"
+    },
+    {
+      "vacancy_id": 107157520,
+      "published_at": "2024-09-14",
+      "description_sha256": "57ebbb36961e45efa8716723efc333d7457912efd840c01f80ffe4bd5fbbabb4"
+    },
+    {
+      "vacancy_id": 107156802,
+      "published_at": "2024-09-14",
+      "description_sha256": "f946f1e887357634b50ffe28d8d1cbdea1c355bae7971ac46ce8a815e32a79d2"
+    },
+    {
+      "vacancy_id": 107154503,
+      "published_at": "2024-09-14",
+      "description_sha256": "2cff5285657682b4590a6122409b45b902ee4b348e535c7b89258047e8c708b9"
+    },
+    {
+      "vacancy_id": 107145857,
+      "published_at": "2024-09-14",
+      "description_sha256": "51f5cdcf95c10f7c7653e77487c8feaeb293dce3bd32b4862edafa050e9de146"
+    },
+    {
+      "vacancy_id": 107137357,
+      "published_at": "2024-09-14",
+      "description_sha256": "f5c78c9cfae5b5c297478d994b87af53124576233b0ac3f7a51140903cb11335"
+    },
+    {
+      "vacancy_id": 107123335,
+      "published_at": "2024-09-14",
+      "description_sha256": "41ed06674d1c4a0112fa582a768088dfab33801ffc781f899487f646ef195c89"
+    },
+    {
+      "vacancy_id": 107116399,
+      "published_at": "2024-09-14",
+      "description_sha256": "5d18cb6d88d2c1e7a0d6390ff59565d67c2b76320ae02b90a598e1f38d4950d8"
+    },
+    {
+      "vacancy_id": 107108101,
+      "published_at": "2024-09-14",
+      "description_sha256": "16befe9f212d07b1aa6af0eccc8c7f2216b31d52842d4db32194bdcaa7c29b26"
+    },
+    {
+      "vacancy_id": 107100563,
+      "published_at": "2024-09-14",
+      "description_sha256": "bb839f783a6c77dd8caffdc5f0ddc80f649874ba37b18b94309ccb85114dad79"
+    },
+    {
+      "vacancy_id": 107100513,
+      "published_at": "2024-09-14",
+      "description_sha256": "c100e814087238d70305726b763ecf307f08d5b363da7b82d7a038247938444c"
+    },
+    {
+      "vacancy_id": 107097555,
+      "published_at": "2024-09-14",
+      "description_sha256": "95bd0db3b2b8ecaa9b2e63e59aa126a1fd495ee8502e0e743e8410c747e10d6d"
+    },
+    {
+      "vacancy_id": 106868540,
+      "published_at": "2024-09-14",
+      "description_sha256": "de36857df658f3e943cc7cd2f5ab1bafcae3a36cfdb8187dc68753f332a7a172"
+    },
+    {
+      "vacancy_id": 106861036,
+      "published_at": "2024-09-14",
+      "description_sha256": "bb917eaa1a0cd473e21f1fad6226404fe1e0902b2b8d6b4214e3391ad7640ec0"
+    },
+    {
+      "vacancy_id": 106855281,
+      "published_at": "2024-09-14",
+      "description_sha256": "7ffd6d68c3907fc9c60ca26a68deb622e61d232c3ec2cbdbcdd02c22a8354243"
+    },
+    {
+      "vacancy_id": 106843115,
+      "published_at": "2024-09-14",
+      "description_sha256": "fdc91a16f1015352f403b002f94c4555b7d338284c3380790f1451a46d072d81"
+    },
+    {
+      "vacancy_id": 106832145,
+      "published_at": "2024-09-14",
+      "description_sha256": "5941f7acd5719b43b999a046adae959a23ce4931577b58b03ccb6f62024e2483"
+    },
+    {
+      "vacancy_id": 106830009,
+      "published_at": "2024-09-14",
+      "description_sha256": "209234077a92ecc03dedee7842f65716fad8ec34007a2ece4ca0bde6714a3909"
+    },
+    {
+      "vacancy_id": 106828035,
+      "published_at": "2024-09-14",
+      "description_sha256": "7b296452c4dec2111360f91e3b07f1f630a1f84aeab0f959efea48d3d72ec3a2"
+    },
+    {
+      "vacancy_id": 106824350,
+      "published_at": "2024-09-14",
+      "description_sha256": "32297cd1d9972062cd301e290a45ec06f3db6c991ca54af8ff2353ce6518594a"
+    },
+    {
+      "vacancy_id": 106824149,
+      "published_at": "2024-09-14",
+      "description_sha256": "64eed9f0060caf10737b68139112599ac395295756fb195b731e00792f3e1569"
+    },
+    {
+      "vacancy_id": 106671713,
+      "published_at": "2024-09-14",
+      "description_sha256": "91c1dbd824f4754632dc718f440a4819faefc6e14d222f2fe5a66c93e51b6f59"
+    },
+    {
+      "vacancy_id": 106662739,
+      "published_at": "2024-09-14",
+      "description_sha256": "ed1331eb043128366f8b0b9c31af6449e82567bd42396fd28b1f55bc8820bc28"
+    },
+    {
+      "vacancy_id": 106653125,
+      "published_at": "2024-09-14",
+      "description_sha256": "7b5a59b010e3bd23aa7a1aa5cb12a501993701954118b991b31e7a6c3287c5f2"
+    },
+    {
+      "vacancy_id": 106648720,
+      "published_at": "2024-09-14",
+      "description_sha256": "7505505f69f4da5bb94fcd37a3e5dfae94d5c5ebb81ba488f7001cf0a94c7538"
+    },
+    {
+      "vacancy_id": 106647836,
+      "published_at": "2024-09-14",
+      "description_sha256": "e0dacdc1ed6289796038f6c4394c95bb08d60839e972d930d7135dd2b5982b9e"
+    },
+    {
+      "vacancy_id": 106638022,
+      "published_at": "2024-09-14",
+      "description_sha256": "661c5770f85005bb2949aa7111ca8d7b1112143d5391e0e42541bba07a4de190"
+    },
+    {
+      "vacancy_id": 106633548,
+      "published_at": "2024-09-14",
+      "description_sha256": "41a9b300cfbef810696fb8506240dbb06c07a94ced2f28d0bdfcc560a3dda93a"
+    },
+    {
+      "vacancy_id": 106619212,
+      "published_at": "2024-09-14",
+      "description_sha256": "24199bc7452b7ed83b42e18fb31b5a1d395adcbf8f729c482ea7bbbd0c1bcdc3"
+    },
+    {
+      "vacancy_id": 106577257,
+      "published_at": "2024-09-14",
+      "description_sha256": "813b7486ad65cccdfd2f5696dc5f97342bd76dbe96dd4250f41e39d97855d720"
+    },
+    {
+      "vacancy_id": 106575334,
+      "published_at": "2024-09-14",
+      "description_sha256": "a9c97a427087e5319f938d27bff48e768f60a05e144753725b7552004b9ea0a9"
+    },
+    {
+      "vacancy_id": 106570569,
+      "published_at": "2024-09-14",
+      "description_sha256": "b34de25ca9d8e37b7840fd53294ccffd575fca8e954d9bd612a4f2ba7356b470"
+    },
+    {
+      "vacancy_id": 106559178,
+      "published_at": "2024-09-14",
+      "description_sha256": "aa3ae09798afdf76aaa847068b03e38aebb613502552ac993e3583850839862b"
+    },
+    {
+      "vacancy_id": 106549036,
+      "published_at": "2024-09-14",
+      "description_sha256": "f44576b590120036b98ccd0f12bd2539efd314e816e7c3060f893d07fea558b2"
+    },
+    {
+      "vacancy_id": 106548278,
+      "published_at": "2024-09-14",
+      "description_sha256": "29dc2ee4cbc64f7d208362e0852cb742a27d602f253345327102afc86f9dce73"
+    },
+    {
+      "vacancy_id": 106535950,
+      "published_at": "2024-09-14",
+      "description_sha256": "a5c00f0ecf1dd4c729899bf8676d622349322386a0b884f50a46ef5d627a0510"
+    },
+    {
+      "vacancy_id": 106412152,
+      "published_at": "2024-09-14",
+      "description_sha256": "b4b4170a65b0049b641a9629393c44804503962b5a02c3a7fd31c254acc81677"
+    },
+    {
+      "vacancy_id": 106402352,
+      "published_at": "2024-09-14",
+      "description_sha256": "61aa20b6a9feae920409d46f98ac95f98512177e28d8c922d9010a304a9350e7"
+    },
+    {
+      "vacancy_id": 106379403,
+      "published_at": "2024-09-14",
+      "description_sha256": "85af420524a25dbc4a223e74070ddb09430e10f6d0d2581cb078de67fb96cf4f"
+    },
+    {
+      "vacancy_id": 106376882,
+      "published_at": "2024-09-14",
+      "description_sha256": "eb0c7c4937503180aa9104a344cd643190a4b49d72b58428cd245e72b081a2dd"
+    },
+    {
+      "vacancy_id": 106138630,
+      "published_at": "2024-09-14",
+      "description_sha256": "c25504cdbf5f3bbc53a6b81f93f7ecce42a02c683e10307ed71cd95760a17f32"
+    },
+    {
+      "vacancy_id": 106134233,
+      "published_at": "2024-09-14",
+      "description_sha256": "565950e0411628485eb848b9da211c43b2e7cfda98181532f4da37d5338760d1"
+    },
+    {
+      "vacancy_id": 106133280,
+      "published_at": "2024-09-14",
+      "description_sha256": "85b6e7992ab8d872e477f0f9fc3230394719c290318871080c5e9029e3f959ae"
+    },
+    {
+      "vacancy_id": 106129880,
+      "published_at": "2024-09-14",
+      "description_sha256": "10cd528adead37d2a5339ce638e57c32d4d047cbf5a21e773b788ade244d75a2"
+    },
+    {
+      "vacancy_id": 106123092,
+      "published_at": "2024-09-14",
+      "description_sha256": "708305077b1ad14ec5c84e42169688b8c38b1282afa91c2ea33cdb7cda7dbc20"
+    },
+    {
+      "vacancy_id": 106117988,
+      "published_at": "2024-09-14",
+      "description_sha256": "ba8ce9a7b9eee3933ac3c81a0e97b581eb7e9284cde9cdb4150b2beb9f9430f9"
+    },
+    {
+      "vacancy_id": 106088180,
+      "published_at": "2024-09-14",
+      "description_sha256": "6aed1099764c16338522d78979495a0612f80b05d1ebef019bac6e2190c08102"
+    },
+    {
+      "vacancy_id": 106086203,
+      "published_at": "2024-09-14",
+      "description_sha256": "6d05405342a61ff1f19b3fd29ccb0ddd0a2e48eae27cd450355160d53bc4991b"
+    },
+    {
+      "vacancy_id": 105877498,
+      "published_at": "2024-09-14",
+      "description_sha256": "662db45af719c80a0990c5d9f7bd4cf3d96900938f3802fb01bcfd4cd5d417c5"
+    },
+    {
+      "vacancy_id": 105865176,
+      "published_at": "2024-09-14",
+      "description_sha256": "2594a8f46faf597286387f05a9d773f13eb02906a1a3486bd391cf20cf024434"
+    },
+    {
+      "vacancy_id": 105681557,
+      "published_at": "2024-09-14",
+      "description_sha256": "0a166a70a600e1dacad338d8fdf4586d10ac4b560ac2463962e93d2f4ca28393"
+    },
+    {
+      "vacancy_id": 105678472,
+      "published_at": "2024-09-14",
+      "description_sha256": "9d742ea053a80439075fd4c2e3f382c1b0702257925b708d16961a098dc29e0e"
+    },
+    {
+      "vacancy_id": 105404396,
+      "published_at": "2024-09-14",
+      "description_sha256": "4c096937e7d85af061ab94e5d8dba0cc5448a6880291d1bfa2c135cbfb1e86a3"
+    },
+    {
+      "vacancy_id": 105133634,
+      "published_at": "2024-09-14",
+      "description_sha256": "8d6c2fb73380ffed2f46f0f9920e42ca6b7f8774aa72bb7c833789e4a7aa1818"
+    },
+    {
+      "vacancy_id": 104973471,
+      "published_at": "2024-09-14",
+      "description_sha256": "b6f0456aa85b6eca7a8b9fb551a0b921b05774be88d3f4f686299b6cb39d9385"
+    },
+    {
+      "vacancy_id": 104636062,
+      "published_at": "2024-09-14",
+      "description_sha256": "c49a9197fb0031b4bc988a0300fdf67d3737f36b31b59364f1c4ec0ea89a97e9"
+    },
+    {
+      "vacancy_id": 104381719,
+      "published_at": "2024-09-14",
+      "description_sha256": "08af1c09e76a84121e4b9c249b5883ebfcee7f20d67272069b4bc7892d16a640"
+    },
+    {
+      "vacancy_id": 104209024,
+      "published_at": "2024-09-14",
+      "description_sha256": "dbcb7b0a9bdacdd2c20dcef46db4f378e58f1f528f378264f3dc0e0d90c3af14"
+    },
+    {
+      "vacancy_id": 103989947,
+      "published_at": "2024-09-14",
+      "description_sha256": "1419f31bfdeb9d44ddf3a3f1e1aa9a3318e89b8e0c3d67fb0190d81e399ecfe4"
+    },
+    {
+      "vacancy_id": 103988388,
+      "published_at": "2024-09-14",
+      "description_sha256": "024ad2244075c7a50bf37b2c5996852e020b0aef602c587b949a502f5e0591bd"
+    },
+    {
+      "vacancy_id": 103058156,
+      "published_at": "2024-09-14",
+      "description_sha256": "f4354dcc98b667d1a5dae30527ba837d933d744f118ba23b24f08158a54d5fe7"
+    },
+    {
+      "vacancy_id": 102653602,
+      "published_at": "2024-09-14",
+      "description_sha256": "9852ad986a9091483e25a3bfb476252d4de8e42e8eec0e93c16061df458409f7"
+    },
+    {
+      "vacancy_id": 100592070,
+      "published_at": "2024-09-14",
+      "description_sha256": "ce5408a3adb1aba35fa62701f0b76a32ee374dd4c82966050e4f8d20c86d3e02"
+    },
+    {
+      "vacancy_id": 100585662,
+      "published_at": "2024-09-14",
+      "description_sha256": "824ae673ac4f86562e5977016c9a57968587273ee62126505d5779dbe5dec7b3"
+    },
+    {
+      "vacancy_id": 96610425,
+      "published_at": "2024-09-14",
+      "description_sha256": "4fd8512c02a6a3c561a0958d65c81ed79bce96a6bf6e32e5f484bc44e1172681"
+    },
+    {
+      "vacancy_id": 94684700,
+      "published_at": "2024-09-14",
+      "description_sha256": "612c364600b47f70ee9e57c74f99c45a2de82eb7ef186c3d817237c424824691"
+    },
+    {
+      "vacancy_id": 93233715,
+      "published_at": "2024-09-14",
+      "description_sha256": "504d6e0cb2969704c9e427335e47396030c4d18b1c93f757ca576b47245499b3"
+    },
+    {
+      "vacancy_id": 92202389,
+      "published_at": "2024-09-14",
+      "description_sha256": "51582417487f98482335d5f52d636229b0d15d0c3311978807cf354c2addf444"
+    },
+    {
+      "vacancy_id": 107268519,
+      "published_at": "2024-09-13",
+      "description_sha256": "09dcd11b8f72be07657f112cc33f51a74b6ce1db5e866bfee965fd619c598cd1"
+    },
+    {
+      "vacancy_id": 107267167,
+      "published_at": "2024-09-13",
+      "description_sha256": "746cb8a4c240f14a3b09a94236167a2e98de2dbb7e4098edec1d13b32382782a"
+    },
+    {
+      "vacancy_id": 107263691,
+      "published_at": "2024-09-13",
+      "description_sha256": "1ab843f383ed3f354a6bbef9b910a737cc41464f907ca22df70c18db4f7593b5"
+    },
+    {
+      "vacancy_id": 107259790,
+      "published_at": "2024-09-13",
+      "description_sha256": "9c4518bed29a8bd345d3f08fb21da073ef55fcdc28f4e9c9ed28413d89d27d0b"
+    },
+    {
+      "vacancy_id": 107257345,
+      "published_at": "2024-09-13",
+      "description_sha256": "03c2e5ec83c2e4a7c9f570a1e4f9bbff89904022cab0830275f501422f750441"
+    },
+    {
+      "vacancy_id": 107257297,
+      "published_at": "2024-09-13",
+      "description_sha256": "2f3c6cf98f17ef23a3ca62819938274bc6a9252d0a554e59afb74072f487c6e9"
+    },
+    {
+      "vacancy_id": 107256703,
+      "published_at": "2024-09-13",
+      "description_sha256": "9d7d391b415880fbd2b750ded116d69cefcf3a786489e9811d038888ea52e4b3"
+    },
+    {
+      "vacancy_id": 107255173,
+      "published_at": "2024-09-13",
+      "description_sha256": "cb356bae2ea587fa0a5ebaff422a702d858266df6181616b85412a425af7f906"
+    },
+    {
+      "vacancy_id": 107252177,
+      "published_at": "2024-09-13",
+      "description_sha256": "4de5c5ed6e3699c371f5846cd4547f3495f8842c17671d17bd55b488625ad4a5"
+    },
+    {
+      "vacancy_id": 107251431,
+      "published_at": "2024-09-13",
+      "description_sha256": "f678b9a674a1ed9b082904dde1c0494a103acffa98f527c67009f478e122f5bc"
+    },
+    {
+      "vacancy_id": 107248501,
+      "published_at": "2024-09-13",
+      "description_sha256": "3b87c0046d75e7a50913c062eea5e1b5fbba10b1dcb36fb75ae07672f8844735"
+    },
+    {
+      "vacancy_id": 107246784,
+      "published_at": "2024-09-13",
+      "description_sha256": "08c39bee7fd158d5c3f837dff7323e5470ae56833962cc0192f518071a901f17"
+    },
+    {
+      "vacancy_id": 107230635,
+      "published_at": "2024-09-13",
+      "description_sha256": "cc0b9ef227cfaf481387f198dd7a5baa833498cf7b88fb47a259743b261cb357"
+    },
+    {
+      "vacancy_id": 107045223,
+      "published_at": "2024-09-13",
+      "description_sha256": "a94b93b13e7c2df4c2a44072820ec77f33aa8921c22b3d7bdb33c086022001a7"
+    },
+    {
+      "vacancy_id": 107027586,
+      "published_at": "2024-09-13",
+      "description_sha256": "90d089098baed4e50dfa7b54e4d583c69d31fabd819cf479c4005720d27d29ca"
+    },
+    {
+      "vacancy_id": 106796635,
+      "published_at": "2024-09-13",
+      "description_sha256": "6b67a12ab5fb6ff9c7aba73c56478e1e54d4c2e63a9201d301231b2862d791c1"
+    },
+    {
+      "vacancy_id": 106594031,
+      "published_at": "2024-09-13",
+      "description_sha256": "3dcf190abfbbe9e3202830b5b61de8dcfcc988deb68a1585276faa317276dbfb"
+    },
+    {
+      "vacancy_id": 106590542,
+      "published_at": "2024-09-13",
+      "description_sha256": "78e658054774eeea9655d601408ae659a176b4d36e5b4871cf95c9c057210d71"
+    },
+    {
+      "vacancy_id": 106523905,
+      "published_at": "2024-09-13",
+      "description_sha256": "af2f5c42172f5e37eae5956dc3b6105b1a3d0a6f5cf845db37c789442cf35490"
+    },
+    {
+      "vacancy_id": 106521044,
+      "published_at": "2024-09-13",
+      "description_sha256": "ad5aaa45091fe41ebd0eab9d5c27e173abd239cdb23697f2e0e2be0fa9ea10f7"
+    },
+    {
+      "vacancy_id": 106506919,
+      "published_at": "2024-09-13",
+      "description_sha256": "504d8b5b38805d5c816088c3a73d905ed5adf34e3a3ea14882d625ce3dc465ef"
+    },
+    {
+      "vacancy_id": 106350000,
+      "published_at": "2024-09-13",
+      "description_sha256": "699ac22503d72e037114c4f025a898061ad5e5f453caed07799814914dd2e449"
+    },
+    {
+      "vacancy_id": 106333356,
+      "published_at": "2024-09-13",
+      "description_sha256": "678b766253ea8e18ee8b4b9e2a7cd6f59917f30f139bd7e5bd3b2ca0a321994c"
+    },
+    {
+      "vacancy_id": 106050736,
+      "published_at": "2024-09-13",
+      "description_sha256": "226baa25130f3a163314f4dced2e6f67fb08b4f54e9dc89751eec89c1404b675"
+    },
+    {
+      "vacancy_id": 106042765,
+      "published_at": "2024-09-13",
+      "description_sha256": "e36277e9c0d56eb7c9b2ebe7d9dd2e1b22c39509977f86c4f29478d54392aff7"
+    },
+    {
+      "vacancy_id": 105637960,
+      "published_at": "2024-09-13",
+      "description_sha256": "3fabb70f66c51b985577419495086444799e0f7248fb8305f57cb24a675733dd"
+    },
+    {
+      "vacancy_id": 104970252,
+      "published_at": "2024-09-13",
+      "description_sha256": "2388d1269bfe5eff067fbbaad530a7d73ad093cc54534d512246530dade86a69"
+    },
+    {
+      "vacancy_id": 104870373,
+      "published_at": "2024-09-13",
+      "description_sha256": "b585e958c1aac25c128747068ccb447c530195ad1009c8c2e9fd21f26770c4a0"
+    },
+    {
+      "vacancy_id": 102345845,
+      "published_at": "2024-09-13",
+      "description_sha256": "3610107f240221fadb0ace4b20e61832ce0a62570675ad769289fd1b350da58c"
+    },
+    {
+      "vacancy_id": 102211426,
+      "published_at": "2024-09-13",
+      "description_sha256": "5d8baa76368e87aab576f7f022b038f0307a35c2e99c642f5bd9db546cea8174"
+    },
+    {
+      "vacancy_id": 101951553,
+      "published_at": "2024-09-13",
+      "description_sha256": "f3544e1bf3f5b104c177690468d1d8c5ab80ee4f97d9283c6b6704df6e3f74b9"
+    },
+    {
+      "vacancy_id": 101741848,
+      "published_at": "2024-09-13",
+      "description_sha256": "b820d6dbd1daba179a408e7c435ef173b936d7538702d643bc8889dd6af9bb14"
+    },
+    {
+      "vacancy_id": 101514782,
+      "published_at": "2024-09-13",
+      "description_sha256": "4cb6356605d8d5a3faa6a6d32b1fc676e8da7a0e87e07d1a1bd55ceaac03aa09"
+    },
+    {
+      "vacancy_id": 93315529,
+      "published_at": "2024-09-13",
+      "description_sha256": "560bb7e0496ba17280c14e402e8100d88e1adb9e6fbdad8b5e392b5ec9113d96"
+    },
+    {
+      "vacancy_id": 86299667,
+      "published_at": "2024-09-13",
+      "description_sha256": "c530fde64d5df85396daf2d7482a115a9674e504c67291d49393403449a4e6ce"
+    },
+    {
+      "vacancy_id": 83395419,
+      "published_at": "2024-09-13",
+      "description_sha256": "ab848a297158dd153b4f0cdedad66840297a32c0869dda3df149233540486f74"
+    },
+    {
+      "vacancy_id": 107215872,
+      "published_at": "2024-09-12",
+      "description_sha256": "5332b9b36039f11ff54e87229dfed06b69e911436bc859d6a79f6f6875257097"
+    },
+    {
+      "vacancy_id": 107215774,
+      "published_at": "2024-09-12",
+      "description_sha256": "100c643e7bd08df0c98bd4af3cbb6ef83c4bf599012bda9bcb933c7279a493aa"
+    },
+    {
+      "vacancy_id": 107215171,
+      "published_at": "2024-09-12",
+      "description_sha256": "13fe56ccf1f418e148599ff2a6011e54fedaa298d380e25b1c2ed5cf77ff2f40"
+    },
+    {
+      "vacancy_id": 107214245,
+      "published_at": "2024-09-12",
+      "description_sha256": "f1776e384c67448c6c99132c5f5687ff148b281e0f5a0e8b0c282de0d81580d7"
+    },
+    {
+      "vacancy_id": 107211753,
+      "published_at": "2024-09-12",
+      "description_sha256": "aa77e0fc2352040d6301425637f17ecb7b54ab0d4ea8c7d58ef92859410e0c79"
+    },
+    {
+      "vacancy_id": 107211465,
+      "published_at": "2024-09-12",
+      "description_sha256": "877b85ab1feb57022911cad7d1edaaff12ebec39c95bb18e2fcfb8330deddc32"
+    },
+    {
+      "vacancy_id": 107202758,
+      "published_at": "2024-09-12",
+      "description_sha256": "dbea6a0baf4b7aad3ef355007cf162d93740b507b27f3a83c9736f8504c75d15"
+    },
+    {
+      "vacancy_id": 107199831,
+      "published_at": "2024-09-12",
+      "description_sha256": "40057e20c6fcc7ee1abfad9bdd5d144630cea1968bdb7712b866a5c5ac2afdb7"
+    },
+    {
+      "vacancy_id": 107198611,
+      "published_at": "2024-09-12",
+      "description_sha256": "baaa40848ce9bc2d6dd97764992872a598e5d39ec5387b0b99f195e9739fd6b8"
+    },
+    {
+      "vacancy_id": 107196523,
+      "published_at": "2024-09-12",
+      "description_sha256": "d222af94e7672c0c67d965b100ef396c74032c4925108f7a598182be1fd63036"
+    },
+    {
+      "vacancy_id": 107196286,
+      "published_at": "2024-09-12",
+      "description_sha256": "ad87c5423bb8b0cb56b0691f725acc5debc7f3a6a4bf2be36bc0b09a6bd7c37c"
+    },
+    {
+      "vacancy_id": 107192182,
+      "published_at": "2024-09-12",
+      "description_sha256": "f0c100a831c49a1f91bef4965180b96a0210334bb33ec73af40bd7d70acc5072"
+    },
+    {
+      "vacancy_id": 107191348,
+      "published_at": "2024-09-12",
+      "description_sha256": "fd5e40cf31bc89cee9c80593ef25eb0f022cc7ea0abb7f7cb6349fc056dcf9bd"
+    },
+    {
+      "vacancy_id": 107188817,
+      "published_at": "2024-09-12",
+      "description_sha256": "53fb77692145b7d1defe9ea87314a528e1b92be89b1eca8489bdda03b67b6576"
+    },
+    {
+      "vacancy_id": 107187983,
+      "published_at": "2024-09-12",
+      "description_sha256": "6369b4c2543349a6da24ec980effe9360452874a40913fa61ea823b25e3bd685"
+    },
+    {
+      "vacancy_id": 107187353,
+      "published_at": "2024-09-12",
+      "description_sha256": "2fb9b82610508afed65df324504762646005c1867bdf9422a0f0a95cb5f31b2f"
+    },
+    {
+      "vacancy_id": 107185689,
+      "published_at": "2024-09-12",
+      "description_sha256": "b3fa410a79e4951d26f96be73bdfa7a47d194c55fb9164aefc97d92100faef32"
+    },
+    {
+      "vacancy_id": 107185025,
+      "published_at": "2024-09-12",
+      "description_sha256": "58e9c15186c8120c70cdd5ddceb6ff9de33c3d1ad85871fb0e3abc25fba7e735"
+    },
+    {
+      "vacancy_id": 107179819,
+      "published_at": "2024-09-12",
+      "description_sha256": "4d6d293a8ce84c8a3036ffdc0b58f13b1f2eba11a71a4dd3568c43f2382d426c"
+    },
+    {
+      "vacancy_id": 107178911,
+      "published_at": "2024-09-12",
+      "description_sha256": "0ff6b10bb5f6807bb6baf321d26bd8967421ad709bc2d2c71bb8e0502cccc203"
+    },
+    {
+      "vacancy_id": 107178471,
+      "published_at": "2024-09-12",
+      "description_sha256": "1fd58e9fbadde83aa5faa490c21adff02cbca5804f6f5776f39bd12df56fe920"
+    },
+    {
+      "vacancy_id": 107174797,
+      "published_at": "2024-09-12",
+      "description_sha256": "68527d8f2f99f85136e6f9854d82da931adab3fbd27fc274b7b6c5664fa7a710"
+    },
+    {
+      "vacancy_id": 107163382,
+      "published_at": "2024-09-12",
+      "description_sha256": "060c91a143bfb106c31d6b4ee32fd3c99d8b5a9d0644c16fa686476a7f168603"
+    },
+    {
+      "vacancy_id": 107159497,
+      "published_at": "2024-09-12",
+      "description_sha256": "5e99b8b5957b7279f395b1467a72a2d5f23894445d52025a42a2d9c8484fb6db"
+    },
+    {
+      "vacancy_id": 107159429,
+      "published_at": "2024-09-12",
+      "description_sha256": "3eebf22a08dca2436dbf4d6b6e32673c9b4431acb7baac29dbb8991b75100995"
+    },
+    {
+      "vacancy_id": 107137311,
+      "published_at": "2024-09-12",
+      "description_sha256": "ccf71108e2a03812c59a1e53549b00052fa103a9f86f1e830bbc90e362c4c769"
+    },
+    {
+      "vacancy_id": 107017983,
+      "published_at": "2024-09-12",
+      "description_sha256": "c0c02ec438b7ef8292a2ead208ecf7863627c47084d7c1c1079a8ec7fee0a791"
+    },
+    {
+      "vacancy_id": 107005863,
+      "published_at": "2024-09-12",
+      "description_sha256": "776edf2159210864a63263725acbb6bef44b866f1c60fa877e9274bf34091e1f"
+    },
+    {
+      "vacancy_id": 107005569,
+      "published_at": "2024-09-12",
+      "description_sha256": "eb36a338fe68794445f62cb55d75c7f32901a49b71673363ed4019c5a0e99355"
+    },
+    {
+      "vacancy_id": 106996312,
+      "published_at": "2024-09-12",
+      "description_sha256": "f8ac604e86dbc28af3ab2c3937c26554e4d22285d2c5f6f85b7622608ad0dce0"
+    },
+    {
+      "vacancy_id": 106995113,
+      "published_at": "2024-09-12",
+      "description_sha256": "230263be9df28369b413ef421a0683d0494071686ee984ca9278e525e2ecd23f"
+    },
+    {
+      "vacancy_id": 106921350,
+      "published_at": "2024-09-12",
+      "description_sha256": "9e279da7834d431c3fca8d39273280c3aa116ee7c32407684d52061c76722436"
+    },
+    {
+      "vacancy_id": 106920713,
+      "published_at": "2024-09-12",
+      "description_sha256": "6d41f49e04cebc20b4180dcd6066f4ed4f2ab0d9fc174fed8aeed8123c2f4ecc"
+    },
+    {
+      "vacancy_id": 106906004,
+      "published_at": "2024-09-12",
+      "description_sha256": "65cde0a2d6801ebf9917c980d6ebbae53bc22bc88d27cbdfe963ab3ed96f404d"
+    },
+    {
+      "vacancy_id": 106902842,
+      "published_at": "2024-09-12",
+      "description_sha256": "c22350787dee74fba432c3265080e0c7dba1fdb6342db9393b2b268ba556bbab"
+    },
+    {
+      "vacancy_id": 106877454,
+      "published_at": "2024-09-12",
+      "description_sha256": "0970d2892b0b63e50eaaa18fb58d1e3e9ce03dce57d3019d3078b50075d73eb8"
+    },
+    {
+      "vacancy_id": 106737369,
+      "published_at": "2024-09-12",
+      "description_sha256": "0e0be97445f89697110e972685d18381a201c5951a89f4ccba604a9445d7bef4"
+    },
+    {
+      "vacancy_id": 106706955,
+      "published_at": "2024-09-12",
+      "description_sha256": "5fb2a2e37e60a3b20b4dbb4276e1d8dc8abf3398e223c4a71e23d3bba2c1abe5"
+    },
+    {
+      "vacancy_id": 106698399,
+      "published_at": "2024-09-12",
+      "description_sha256": "6a9c0a2b8870727156a454b42a83257c3f86940118a0edf0333ce82550dc1f23"
+    },
+    {
+      "vacancy_id": 106587281,
+      "published_at": "2024-09-12",
+      "description_sha256": "a0d571f11b2081b84c15fd03d2ba57863b55b3323bbdca32acc15272f9668912"
+    },
+    {
+      "vacancy_id": 106466112,
+      "published_at": "2024-09-12",
+      "description_sha256": "be89b043e2836ec937f7dd7198ab32e701d3687689015689bc0572d14b562863"
+    },
+    {
+      "vacancy_id": 106463824,
+      "published_at": "2024-09-12",
+      "description_sha256": "f980344ebe916052efd77b5ee91f91725f8067063bb422ee6fc357c3a178c70d"
+    },
+    {
+      "vacancy_id": 106440486,
+      "published_at": "2024-09-12",
+      "description_sha256": "14a7cb7d5aa9e9b506b7a9546006bcb00a01b6390556b9ebce233cb52b080650"
+    },
+    {
+      "vacancy_id": 106438196,
+      "published_at": "2024-09-12",
+      "description_sha256": "8f5053a671785d808d4511385fffd424c83f1ce5ad188a6a4442a65b0bc364e1"
+    },
+    {
+      "vacancy_id": 106430110,
+      "published_at": "2024-09-12",
+      "description_sha256": "c1c2b849f9aee189d234824bd94f158f76635f7651c38fb982d25ceee8c8c63f"
+    }
+  ]
+}

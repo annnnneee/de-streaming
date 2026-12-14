@@ -1,0 +1,8 @@
+$ docker compose up -d --wait --wait-timeout 180
+ Container de-streaming-kafka-1 Running 
+ Container de-streaming-kafka-1 Waiting 
+ Container de-streaming-kafka-1 Healthy 
+Kafka: два топика, одна партиция в каждом
+Каталог: SQLite из ДЗ 6. Таблица: streaming.answers_20261214_104247_67713d
+Запуск: 20261214-104247-67713d
+Код завершения: 0

@@ -1,0 +1,22 @@
+$ /Users/annabondarenko/Desktop/de/streaming/.venv/bin/python scripts/verify.py
+at_least_150: OK
+selected_from_silver: OK
+batch_unchanged: OK
+ordered_descending: OK
+unique_descriptions: OK
+same_catalog: OK
+no_losses: OK
+no_duplicates: OK
+same_schema: OK
+benchmark_20_longest: OK
+benchmark_metrics: OK
+chunk_decision: OK
+forced_stop: OK
+offset_preserved: OK
+metrics: OK
+resumed_from_offset: OK
+answer_values: OK
+kafka_matches_iceberg: OK
+Все проверки пройдены. В Iceberg 150 ответов без потерь и дублей
+Выгрузка: results/20261214-104247-67713d/answers.csv
+Код завершения: 0

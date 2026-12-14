@@ -1,0 +1,10 @@
+{
+  "count": 150,
+  "elapsed_seconds": 361.31419770792127,
+  "pause_seconds": 124.59685879107565,
+  "active_seconds": 236.71733891684562,
+  "vacancies_per_minute_including_pause": 24.909068221214515,
+  "vacancies_per_minute_excluding_pause": 38.02002861801996,
+  "final_group_lag": 0,
+  "final_pipeline_lag": 0
+}

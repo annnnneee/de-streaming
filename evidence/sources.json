@@ -1,0 +1,7 @@
+{
+  "kafka": "https://kafka.apache.org/41/getting-started/docker/",
+  "kafka_transactions": "https://docs.confluent.io/platform/current/clients/confluent-kafka-python/html/index.html",
+  "model": "https://ollama.com/library/laya",
+  "backend": "https://docs.ollama.com/api/systemone",
+  "iceberg": "https://py.iceberg.apache.org/api/"
+}
