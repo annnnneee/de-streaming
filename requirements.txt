@@ -1,0 +1,6 @@
+confluent-kafka==2.12.2
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+boto3==1.40.76
+requests==2.34.2
+jsonschema==4.25.1

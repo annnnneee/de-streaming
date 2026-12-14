@@ -1,0 +1,11 @@
+{
+  "lakehouse": "../lakehouse",
+  "bootstrap_servers": "127.0.0.1:39092",
+  "backend_url": "http://127.0.0.1:11434",
+  "model": "laya:322m-multilingual-bf16",
+  "sample_size": 150,
+  "chunk_chars": 1800,
+  "stop_after": 75,
+  "pause_seconds": 120,
+  "poll_interval_seconds": 2
+}
